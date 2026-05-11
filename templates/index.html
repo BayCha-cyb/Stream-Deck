@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Remote Deck</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css?v=5">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════
+         WELCOME / SPLASH SCREEN
+         Shows on first load, fades out after
+         ═══════════════════════════════════════ -->
+    <div class="splash" id="splash">
+
+        <!-- Animated background orbs -->
+        <div class="splash-orb orb-1"></div>
+        <div class="splash-orb orb-2"></div>
+        <div class="splash-orb orb-3"></div>
+
+        <!-- Logo + title -->
+        <div class="splash-content">
+            <div class="splash-logo" id="splashLogo">
+                <div class="logo-ring"></div>
+                <div class="logo-ring ring-2"></div>
+                <span class="logo-icon">⌨️</span>
+            </div>
+
+            <div class="splash-title" id="splashTitle">Remote Deck</div>
+            <div class="splash-sub" id="splashSub">Your PC. In your hand.</div>
+
+            <!-- Loading bar -->
+            <div class="splash-loader" id="splashLoader">
+                <div class="loader-track">
+                    <div class="loader-bar" id="loaderBar"></div>
+                </div>
+                <div class="loader-text" id="loaderText">Connecting to PC...</div>
+            </div>
+        </div>
+
+        <!-- Credit -->
+        <div class="splash-credit">Made by <span>BC-CYB</span></div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+         MAIN APP  (hidden until splash done)
+         ═══════════════════════════════════════ -->
+    <div class="app-wrapper" id="appWrapper">
+
+        <!-- BANNER -->
+        <div class="active-banner" id="activeBanner">
+            <span class="active-icon" id="activeIcon">🔍</span>
+            <div class="active-text">
+                <div class="active-title" id="activeName">Connecting...</div>
+                <div class="active-subtitle" id="activeWindowText">Waiting for PC</div>
+            </div>
+        </div>
+
+        <!-- GRID -->
+        <div class="grid-container" id="grid"></div>
+
+        <!-- Footer credit (always visible in app) -->
+        <div class="app-credit">BC-CYB</div>
+    </div>
+
+    <script src="/static/script.js?v=5"></script>
+</body>
+</html>

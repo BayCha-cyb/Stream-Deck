@@ -1,0 +1,28 @@
+{
+  "buttons": [
+    {
+      "id": "chrome",
+      "name": "Chrome",
+      "icon": "🌐",
+      "color_class": "chrome",
+      "command": "start chrome",
+      "process": "chrome.exe"
+    },
+    {
+      "id": "files",
+      "name": "Files",
+      "icon": "📁",
+      "color_class": "files",
+      "command": "explorer",
+      "process": "explorer.exe"
+    },
+    {
+      "id": "code",
+      "name": "VS Code",
+      "icon": "💻",
+      "color_class": "files",
+      "command": "code",
+      "process": "code.exe"
+    }
+  ]
+}
